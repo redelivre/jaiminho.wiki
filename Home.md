@@ -1,6 +1,6 @@
 #Instalação:
 
-Instale o o SendPress em seguida instale o Jaiminho. A instalação padrão do wordpress, resolve todos os problemas.
+Instale o o SendPress em seguida instale o Jaiminho. A instalação padrão de plugins do wordpress, resolve todos os problemas.
 
 #Resolvendo o problema na pré-visualização das mensagens:
 
@@ -27,4 +27,5 @@ Existe duas formas de resolver este problema.
 
 `</Directory>`
 
+fonte: http://wordpress.stackexchange.com/questions/994/setting-up-wordpress-with-custom-permalinks-and-no-htaccess-file/1003#1003
 
