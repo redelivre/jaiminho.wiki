@@ -8,7 +8,7 @@ Existe duas formas de resolver este problema.
 
 1) No menu Configurações do Jaiminho Selecione a aba Avançado e procure pela caixa Optional Settings e em seguida selecione a checkbox "Use old permalink with ?sendpress=. "
 
-2) insira a seguinte configuração no seu apache2.conf
+2) Insira a seguinte configuração no seu apache2.conf
 
 `<Directory /var/www/html/redelivre/src/>`
 `RewriteEngine On`
