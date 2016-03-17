@@ -3,3 +3,11 @@ Para obter um arquivo de .po que permite realizar a tradução do jaiminho faça
 find -iname "*.php" >list
 
 xgettext -k_e -k__ --from-code utf-8  -f list -o languages/jaiminho.pot
+
+use o poeditor para editar o jaiminho.pot, em seguida salve o arquivo como jaiminho-lingua_PAIS.po
+
+use o comando abaixo para gerar o arquivo binário:
+
+msgfmt jaiminho-es_AG.po -o sendpress-es_AG.mo
+
+Em seguida coloque op arquivo em wp-contents/language/ pronto esta terminada sua tradução do jaiminho.
