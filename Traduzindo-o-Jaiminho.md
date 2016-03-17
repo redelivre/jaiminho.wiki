@@ -4,7 +4,7 @@ find -iname "*.php" >list
 
 xgettext -k_e -k__ --from-code utf-8  -f list -o languages/jaiminho.pot
 
-use o poeditor para editar o jaiminho.pot, em seguida salve o arquivo como jaiminho-lingua_PAIS.po
+use o poedit para editar o jaiminho.pot, em seguida salve o arquivo como jaiminho-lingua_PAIS.po
 
 use o comando abaixo para gerar o arquivo binário:
 
