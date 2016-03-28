@@ -15,3 +15,7 @@ Em seguida coloque op arquivo em wp-contents/language/ pronto esta terminada sua
 Para juntar dois arquivos .po faça:
 
 msgmerge [old_file.po] [new_file.po] > output.po
+
+ou adicione um .pot no seu arquivo .po usando o poeditor:
+
+Catalog > Update from POT-file.
