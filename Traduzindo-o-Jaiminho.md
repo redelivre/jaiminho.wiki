@@ -11,3 +11,7 @@ use o comando abaixo para gerar o arquivo binário:
 msgfmt jaiminho-es_AG.po -o sendpress-es_AG.mo
 
 Em seguida coloque op arquivo em wp-contents/language/ pronto esta terminada sua tradução do jaiminho.
+
+Para juntar dois arquivos .po faça:
+
+msgmerge [old_file.po] [new_file.po] > output.po
