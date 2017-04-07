@@ -1,3 +1,13 @@
+# Novo processo
+
+Para que as traduções funcionem corretamente temos que editar o arquivo .po da tradução que queremos realizar e em seguida gerar o arquivo .mo colocar ele na pasta languages do sendpress.
+
+msgfmt -o sendpress-pt_BR.mo sendpress-pt_BR.po
+
+# Processo Antigo
+
+Note este processo se mostrou ineficaz e foi abandonado estando na documentação apenas para uma tentativa futura de retomar esse processo
+
 Para obter um arquivo de .po que permite realizar a tradução do jaiminho faça os seguintes comandos em seu console,l você precisa de ter o gettext instalado em seu linux.
 
 find -iname "*.php" >list
