@@ -4,6 +4,10 @@ Para que as traduções funcionem corretamente temos que editar o arquivo .po da
 
 msgfmt -o sendpress-pt_BR.mo sendpress-pt_BR.po
 
+Site que permite relizar varios tipos de conversões inclusive transformar arquivos .mo em .po.
+
+http://tools.konstruktors.com/
+
 # Processo Antigo
 
 Note este processo se mostrou ineficaz e foi abandonado estando na documentação apenas para uma tentativa futura de retomar esse processo
